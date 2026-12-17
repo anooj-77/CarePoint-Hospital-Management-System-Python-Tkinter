@@ -248,7 +248,7 @@ The exact folders may be created automatically when the application runs. Keep a
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/carepoint-hospital-management-system.git
+git clone https://github.com/anooj-77/CarePoint-Hospital-Management-System-Python-Tkinter.git
 ```
 
 ### Step 2: Open the project folder
